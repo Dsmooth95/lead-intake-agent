@@ -145,7 +145,7 @@ Results of a live run (DRY_RUN=false): each sample lead's score, category, actio
 The HubSpot contacts list, sorted by AI score, with the AI summary, AI score and AI category columns filled in for the five sample leads that were written (the spam lead was discarded). The two HubSpot-provided sample contacts at the bottom have no AI data.
 
 ![Contact detail](docs/screenshots/03-contact-detail.png)
-The AI summary, score and category on a single contact.
+The All Properties panel for Alice Johnson, showing the AI category (sales), AI score (5), AI summary and company name (Acme Corp) written by the agent.
 
 ![Deal associated with its contact](docs/screenshots/04-deal.png)
 The "Acme Corp - inbound lead" deal created for a hot lead, in the Sales Pipeline at the Appointment Scheduled stage. The Contacts panel on the right shows it associated with Alice Johnson, and the activity log shows it was created by the Lead Intake Agent.
