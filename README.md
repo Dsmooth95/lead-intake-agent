@@ -148,4 +148,4 @@ The HubSpot contacts list, sorted by AI score, with the AI summary, AI score and
 The AI summary, score and category on a single contact.
 
 ![Deal associated with its contact](docs/screenshots/04-deal.png)
-A deal created for a hot lead, associated with its contact.
+The "Acme Corp - inbound lead" deal created for a hot lead, in the Sales Pipeline at the Appointment Scheduled stage. The Contacts panel on the right shows it associated with Alice Johnson, and the activity log shows it was created by the Lead Intake Agent.
